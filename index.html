@@ -1,116 +1,211 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frankie Video</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="./favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frankie Video | Video editor for YouTube creators</title>
+  <meta name="description" content="Frankie is a video editor for YouTube creators. Cutting, motion design and sound design that keep viewers watching.">
+  <meta name="theme-color" content="#0d0f17">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <nav class="navbar">
-        <div class="logo">Frankie <span>Video</span></div>
-        <ul class="nav-links">
-            <li><a href="#work">Work</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="nav">
+    <div class="wrap nav__row">
+      <a class="logo" href="#top" aria-label="Frankie Video, home">
+        <span class="logo__mark" aria-hidden="true"><i></i><i></i></span>
+        Frankie Video
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact" class="nav__cta">Hire me</a></li>
         </ul>
-    </nav>
+      </nav>
+    </div>
+    <div class="nav__progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
 
-    <header class="hero">
-        <div class="hero-content" style="display: flex; flex-direction: column; align-items: center;">
-            <h1>hi</h1>
-            <p>Professional <span>Video Editing</span> Right Here</p>
-            <a href="https://x.com/frankieAFX" class="btn" style="display: flex; flex-direction: column; align-items: center; width: 120px;" target="_blank">
-                <img src="   https://cdn-icons-png.flaticon.com/512/5968/5968830.png " alt="X account" style="width: 36px; color: white; filter: invert(1);">
-            </a>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1>Edits people watch to the end.</h1>
+          <p class="hero__lede">I'm Frankie, a video editor for YouTubers and creators. I handle the cut, the motion design and the sound, so your footage becomes a story people finish.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="mailto:frankieomts@gmail.com">Hire me</a>
+            <a class="btn btn--ghost" href="#work">See the work</a>
+          </div>
         </div>
-        <!-- <div class="hero-reel">
-            <video src="https://kappa.lol/0AHuXh" autoplay loop muted controls></video>
-        </div> -->
-    </header>
 
-    <section id="work" class="portfolio">
-        <h2>About Me</h2>
-        <div class="video-grid">
-            <img src="./assets/alien.gif" alt="video-card">
+        <figure class="monitor is-empty" id="monitor">
+          <video id="reel" src="assets/minecraftsamp-b.mp4" autoplay muted loop playsinline preload="auto"></video>
+          <div class="monitor__empty" aria-hidden="true">
+            <span>Reel not found</span>
+            <small>Add a video at assets/minecraftsamp-b.mp4</small>
+          </div>
+          <div class="monitor__bar">
+            <span class="timecode" id="timecode" aria-hidden="true">00:00:00:00</span>
+            <span class="monitor__btns">
+              <button type="button" class="icon-btn" id="playBtn" aria-label="Pause reel"></button>
+              <button type="button" class="icon-btn" id="muteBtn" aria-label="Turn sound on"></button>
+            </span>
+          </div>
+        </figure>
+      </div>
 
-            <img src="./assets/doc gif.gif" alt="video-card">
-            
-            <img src="./assets/cube.gif" alt="video-card">
-            
-            <!--<img src="./assets/emus.gif" alt="video-card">-->
-            
-            <img src="./assets/ghost gif.gif" alt="video-card">
-            
-            <img src="./assets/pixar gif.gif" alt="video-card">
-            
-            <img src="./assets/pre gif 4.gif" alt="video-card">
-            
-            <img src="./assets/steeple gif.gif" alt="video-card">
-            
-            <img src="./assets/tools.gif" alt="video-card">
-            
-            <img src="./assets/wiz.gif" alt="video-card">
-        </div>
-        <br>
-        <br>
-        <p>I love creating.</p>
-        <p>That's it.</p>
-        <hr style="margin:50px 0;">
-        <div class="video-video">
-            <video src="./assets/minecraftsamp-b.mp4" autoplay loop muted controls></video>
-        </div>
-        <hr style="margin:50px 0;">
-        
-        <div class="video-video">
-            <video src="./assets/longformsampleb.mp4" autoplay loop muted controls></video>
-        </div>
-        <hr style="margin:50px 0;">
-        
-        <h2>Playlist</h2>
-
-        <div class="yt-link">
-            <a href="https://youtube.com/playlist?list=PLcK8Uc59fytc&si=aemDOdwx_mQ89YqD" target="_blank">
-                <img src="./assets/yt-link.png" alt="youtube playlist" title="YT Playlist">
-            </a>
-        </div>
-        <br>
-        <p>Here I will showcase some work whenever I get the chance...</p>
-        
-    </section>
-    <hr>
-    <section id="services" class="services">
-        <h2>What I Do</h2>
-        <div class="service-grid">
-            <div class="service-card">
-                <h3>Cut</h3>
-                <p>Turn your raw footage into a digestible narrative 😁</p>
+      <!-- Scrubbable timeline -->
+      <div class="wrap">
+        <div class="tl" id="timeline">
+          <div class="tl__labels" aria-hidden="true">
+            <span class="tl__ruler-label"></span>
+            <span class="tl__label">V2</span>
+            <span class="tl__label">V1</span>
+            <span class="tl__label tl__label--a">A1</span>
+          </div>
+          <div class="tl__lanes" id="lanes">
+            <div class="tl__ruler" id="ruler" aria-hidden="true"></div>
+            <div class="tl__lane tl__lane--v2" id="laneV2" aria-hidden="true"></div>
+            <div class="tl__lane tl__lane--v1" id="laneV1" aria-hidden="true"></div>
+            <div class="tl__lane tl__lane--a1" aria-hidden="true">
+              <div class="wave wave--dim" id="waveDim"></div>
+              <div class="wave wave--lit" id="waveLit"></div>
             </div>
-            <div class="service-card">
-                <h3>Motion Design</h3>
-                <p>Graphics Animations, visual candy that keeps viewers' brains engaged and reduces the chance they scroll away or click off!</p>
+            <div class="playhead" id="playhead" role="slider" tabindex="0"
+                 aria-label="Reel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+                 aria-valuetext="0 seconds">
+              <span class="playhead__flag" id="flag">0:00</span>
             </div>
-            <div class="service-card">
-                <h3>Sound Design</h3>
-                <p>Some would say that audio is even more important than visuals when it comes to Average View Duration!</p>
-            </div>
-            <div class="service-card">
-                <h3>Premium Assets</h3>
-                <p>Get your channel <b>safelisted</b>! No copyright strikes for you.</p>
-            </div>
-            <div class="service-card">
-                <h3>Lift A Weight Off Your Shoulders</h3>
-                <p>You've been doing your editing but can't find the time to do it anymore? Let me handle it for you.</p>
-            </div>
+          </div>
         </div>
+        <p class="tl__hint">Drag the playhead to scrub the reel. Arrow keys move it one second at a time.</p>
+      </div>
     </section>
 
-    <footer id="contact">
-        <h2>Let's Work Together</h2>
-        <p>Ready to start your next project? Drop me a line.</p>
-        <a href="mailto:frankieomts@gmail.com" class="btn-outline">frankieomts@gmail.com</a>
-    </footer>
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <h2 class="h2">Recent edits</h2>
+        <div class="samples">
+          <article class="sample sample--wide">
+            <div class="frame">
+              <video src="assets/longformsampleb.mp4" muted loop playsinline controls preload="metadata" data-autoplay></video>
+              <div class="frame__empty" aria-hidden="true">Add assets/longformsampleb.mp4</div>
+            </div>
+            <h3>Long-form sample</h3>
+            <p>A full-length edit built around pacing, story beats and clean sound.</p>
+          </article>
+          <article class="sample">
+            <div class="frame">
+              <video src="assets/minecraftsamp-b.mp4" muted loop playsinline controls preload="metadata" data-autoplay></video>
+              <div class="frame__empty" aria-hidden="true">Add assets/minecraftsamp-b.mp4</div>
+            </div>
+            <h3>Minecraft sample</h3>
+            <p>A fast gaming edit with motion graphics and punchy sound.</p>
+          </article>
+          <a class="sample sample--link" href="https://youtube.com/playlist?list=PLcK8Uc59fytc&si=aemDOdwx_mQ89YqD" target="_blank" rel="noopener">
+            <span class="sample--link__title">More on YouTube</span>
+            <span class="sample--link__text">Watch the full playlist. I add new work whenever I get the chance.</span>
+            <span class="sample--link__go" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="studies">
+        <div class="wrap studies__head">
+          <h2 class="h2 h2--sm">Motion studies</h2>
+          <p class="studies__note">Scroll sideways</p>
+        </div>
+        <ul class="studies__strip" id="strip" tabindex="0" aria-label="Motion study gifs, scrolls sideways">
+          <li><img src="assets/alien.gif" alt="Motion study: alien" loading="lazy"></li>
+          <li><img src="assets/doc%20gif.gif" alt="Motion study: doc" loading="lazy"></li>
+          <li><img src="assets/cube.gif" alt="Motion study: cube" loading="lazy"></li>
+          <li><img src="assets/ghost%20gif.gif" alt="Motion study: ghost" loading="lazy"></li>
+          <li><img src="assets/pixar%20gif.gif" alt="Motion study: pixar" loading="lazy"></li>
+          <li><img src="assets/pre%20gif%204.gif" alt="Motion study: pre" loading="lazy"></li>
+          <li><img src="assets/steeple%20gif.gif" alt="Motion study: steeple" loading="lazy"></li>
+          <li><img src="assets/tools.gif" alt="Motion study: tools" loading="lazy"></li>
+          <li><img src="assets/wiz.gif" alt="Motion study: wiz" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section--about" id="about">
+      <div class="wrap about">
+        <p class="about__big">I love creating.<br>That's it.</p>
+        <p class="about__small">I've been cutting videos long enough to know the work isn't the software. It's deciding what stays, what goes and what the viewer feels in between.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <h2 class="h2">What I do</h2>
+        <ul class="rows">
+          <li class="row">
+            <span class="track track--v" title="Video track">V1</span>
+            <h3>Cut</h3>
+            <p>I turn your raw footage into a story that's easy to follow and hard to click away from.</p>
+          </li>
+          <li class="row">
+            <span class="track track--v" title="Video track">V2</span>
+            <h3>Motion design</h3>
+            <p>Graphics and animation that keep viewers' brains engaged and reduce the chance they scroll away or click off.</p>
+          </li>
+          <li class="row">
+            <span class="track track--a" title="Audio track">A1</span>
+            <h3>Sound design</h3>
+            <p>Some would say audio matters even more than visuals for average view duration. I treat it that way.</p>
+          </li>
+          <li class="row">
+            <span class="track track--a" title="Audio track">A2</span>
+            <h3>Premium assets</h3>
+            <p>Music and effects that get your channel <b>safelisted</b>, so there are no copyright strikes.</p>
+          </li>
+          <li class="row">
+            <span class="track track--off" title="Your time">+</span>
+            <h3>Take editing off your plate</h3>
+            <p>Still editing your own videos but out of time? Send me the footage and I'll handle the rest.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="wrap contact">
+        <h2 class="contact__title">Let's work together.</h2>
+        <p class="contact__lede">Tell me about your channel and your next video. I'll reply with a plan and a quote.</p>
+        <div class="contact__mail">
+          <a class="contact__email" href="mailto:frankieomts@gmail.com">frankieomts@gmail.com</a>
+          <button type="button" class="btn btn--ghost" id="copyBtn">Copy email</button>
+          <span class="sr-only" id="copyStatus" role="status" aria-live="polite"></span>
+        </div>
+        <ul class="contact__links">
+          <li><a href="https://x.com/frankieAFX" target="_blank" rel="noopener">X @frankieAFX</a></li>
+          <li><a href="https://youtube.com/playlist?list=PLcK8Uc59fytc&si=aemDOdwx_mQ89YqD" target="_blank" rel="noopener">YouTube playlist</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <span>&copy; <span id="year">2026</span> Frankie Video</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
